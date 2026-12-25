@@ -1,20 +1,20 @@
 # AI Pulse Tracker 实时日报
 
 ## 今日概览
-- 最近成功更新时间：2026/12/25 16:45
+- 最近成功更新时间：2026/12/26 00:24
 - 今日核心判断：核心变化：AI 产品竞争正从单点模型能力转向 Agent 执行、开发入口与多模态场景落地。
-- 24 小时新事件：18
-- 高优先级事件：78
+- 24 小时新事件：16
+- 高优先级事件：75
 
 ## 今日最值得看的实时信号
 - Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1｜来源等级 T0｜Google DeepMind 围绕 Gemini 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
 - Bringing real-time security oversight to AI agents｜来源等级 T0｜Google DeepMind Blog 正在强化 Google DeepMind Blog 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。｜主源: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
-- Show HN: Ravens - Start a task in one AI, pick it up in another｜来源等级 T2｜OpenAI 围绕 Codex 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://ravens.run/
-- How do you run your AI agents?｜来源等级 T2｜Hacker News AI 正在强化 Hacker News AI 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。｜主源: https://news.ycombinator.com/item?id=51046999
+- Amazon opens door to AI shopping assistants despite ad revenue threat｜来源等级 T2｜Hacker News AI 围绕 Hacker News AI 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191
 - 腾讯混元产品页更新｜来源等级 T0｜Tencent 围绕 混元 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://cloud.tencent.com/product/hunyuan
 - 阿里云百炼产品页更新｜来源等级 T0｜Alibaba Cloud 围绕 百炼 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://www.aliyun.com/product/bailian
+- 豆包大模型产品页更新｜来源等级 T0｜字节豆包 围绕 豆包大模型 推出新的 API 或 SDK 能力，重点强化开发者集成和工作流接入。｜主源: https://www.volcengine.com/product/doubao
 
 ## 观察结论卡
 - 今日最值得关注变化：多模态
 - 今日海外最强信号：Research
-- 今日国内跟进点：智谱首份业绩报告发布，探索AGI智能上界 2026/03/31
+- 今日国内跟进点：Kimi K2 Thinking 模型发布并开源，全面提升 Agent 和推理能力
