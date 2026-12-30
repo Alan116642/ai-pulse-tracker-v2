@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T16:30:15.094984+00:00",
+  "generated_at": "2026-12-30T22:21:56.423326+00:00",
   "mode": "live",
   "metrics": {
-    "total_events": 16,
-    "new_events_24h": 16,
-    "first_party_ratio": 0.9,
-    "overseas_ratio": 0.86,
-    "high_priority_events": 75,
-    "last_success_at": "2026-12-30T16:30:15.095854+00:00",
+    "total_events": 17,
+    "new_events_24h": 17,
+    "first_party_ratio": 0.91,
+    "overseas_ratio": 0.83,
+    "high_priority_events": 78,
+    "last_success_at": "2026-12-30T22:21:56.424715+00:00",
     "job_success_rate": 1.0
   },
   "overview": "核心变化：AI 产品竞争正从单点模型能力转向 Agent 执行、开发入口与多模态场景落地。",
@@ -15,28 +15,28 @@
   "weakest_evidence_trend": "enterprise",
   "trend_snapshot": {
     "theme_counts": {
-      "multimodal": 12,
-      "agent": 3,
-      "developer_tooling": 4,
+      "multimodal": 11,
+      "agent": 5,
+      "developer_tooling": 6,
       "enterprise": 1
     },
     "theme_deltas": {
       "7d_vs_30d": {
-        "multimodal": 0.75,
-        "agent": 0.19,
-        "developer_tooling": 0.25,
+        "multimodal": 0.65,
+        "agent": 0.29,
+        "developer_tooling": 0.35,
         "enterprise": 0.06
       },
       "30d_vs_90d": {
-        "multimodal": 0.6,
-        "agent": 0.15,
-        "developer_tooling": 0.2,
+        "multimodal": 0.52,
+        "agent": 0.24,
+        "developer_tooling": 0.28,
         "enterprise": 0.05
       }
     },
     "region_ratio": {
-      "global": 0.81,
-      "cn": 0.19
+      "global": 0.82,
+      "cn": 0.18
     },
     "first_hand_ratio": 0.94,
     "official_ratio_in_priority": 0.88,
@@ -55,8 +55,8 @@
       "Cursor"
     ],
     "release_vs_update": {
-      "release": 0.5,
-      "update": 0.5
+      "release": 0.41,
+      "update": 0.59
     },
     "top_themes": [
       "multimodal",
@@ -70,20 +70,21 @@
   "events": [
     {
       "merged_event_id": "evt-011",
-      "canonical_title": "Paris blames AI for surge in cyberattacks after parliament hit",
+      "canonical_title": "Can AI agent security be a convenient choice rather than just a burden?",
       "company": "Hacker News AI",
       "product": "Hacker News AI",
-      "event_date": "Wed, 30 Dec 2026 16:19:49 +0000",
-      "core_change": "Hacker News AI 围绕 Hacker News AI 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
+      "event_date": "Wed, 30 Dec 2026 20:38:49 +0000",
+      "core_change": "Hacker News AI 正在强化 Hacker News AI 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。",
       "sources_count": 8,
-      "primary_source_url": "https://www.rapporteur.com/news/paris-blames-ai-for-surge-in-cyberattacks-after-parliament-hit/",
+      "primary_source_url": "https://medium.com/humanai/ai-agents-sandbox-as-code-1c202ca5fd1c?sk=69772c74d5be9fb1c19301c617f7ecf9",
       "confidence": 0.99,
-      "merge_type": "same_event",
+      "merge_type": "event_update",
       "primary_source_tier": "T2",
       "trend_tags": [
-        "multimodal"
+        "agent",
+        "developer_tooling"
       ],
-      "strongest_signal": "Hacker News AI 围绕 Hacker News AI 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
+      "strongest_signal": "Hacker News AI 正在强化 Hacker News AI 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。",
       "explain_merge": [
         "同公司、同产品、同能力方向的内容会优先归并。",
         "主源按官方博客 > docs/changelog > GitHub release > 官方账号 > 社区 > 媒体选择。",
@@ -92,43 +93,43 @@
       "supporting_sources": [
         {
           "merged_event_id": "evt-011",
-          "raw_item_id": "hacker-news-ai-2",
-          "source_role": "supporting"
-        },
-        {
-          "merged_event_id": "evt-011",
-          "raw_item_id": "hacker-news-ai-3",
-          "source_role": "supporting"
-        },
-        {
-          "merged_event_id": "evt-011",
-          "raw_item_id": "hacker-news-ai-4",
-          "source_role": "supporting"
-        },
-        {
-          "merged_event_id": "evt-011",
           "raw_item_id": "hacker-news-ai-5",
           "source_role": "supporting"
         },
         {
           "merged_event_id": "evt-011",
-          "raw_item_id": "hacker-news-ai-6",
-          "source_role": "supporting"
-        },
-        {
-          "merged_event_id": "evt-011",
-          "raw_item_id": "hacker-news-ai-7",
-          "source_role": "supporting"
-        },
-        {
-          "merged_event_id": "evt-011",
           "raw_item_id": "hacker-news-ai-8",
-          "source_role": "supporting"
+          "source_role": "primary"
         },
         {
           "merged_event_id": "evt-011",
           "raw_item_id": "hacker-news-ai-1",
-          "source_role": "primary"
+          "source_role": "event_update"
+        },
+        {
+          "merged_event_id": "evt-011",
+          "raw_item_id": "hacker-news-ai-2",
+          "source_role": "event_update"
+        },
+        {
+          "merged_event_id": "evt-011",
+          "raw_item_id": "hacker-news-ai-3",
+          "source_role": "event_update"
+        },
+        {
+          "merged_event_id": "evt-011",
+          "raw_item_id": "hacker-news-ai-4",
+          "source_role": "event_update"
+        },
+        {
+          "merged_event_id": "evt-011",
+          "raw_item_id": "hacker-news-ai-6",
+          "source_role": "event_update"
+        },
+        {
+          "merged_event_id": "evt-011",
+          "raw_item_id": "hacker-news-ai-7",
+          "source_role": "event_update"
         }
       ],
       "processed_items": [
@@ -139,7 +140,8 @@
           "event_type": "feature_update",
           "summary_cn": "Hacker News AI 围绕 Hacker News AI 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
           "keywords": [
-            "silicon-valley"
+            "silicon-valley",
+            "voice"
           ],
           "is_first_party": 0,
           "signal_score": 0.75,
@@ -167,10 +169,10 @@
             "silicon-valley"
           ],
           "is_first_party": 0,
-          "signal_score": 0.68,
-          "usefulness_score": 0.72,
+          "signal_score": 0.69,
+          "usefulness_score": 0.73,
           "silicon_valley_score": 0.95,
-          "novelty_score": 0.6,
+          "novelty_score": 0.62,
           "evidence_type": "community_signal",
           "is_product_signal": 1,
           "keep_for_analysis": 1,
@@ -195,7 +197,7 @@
           "signal_score": 0.67,
           "usefulness_score": 0.71,
           "silicon_valley_score": 0.95,
-          "novelty_score": 0.56,
+          "novelty_score": 0.54,
           "evidence_type": "community_signal",
           "is_product_signal": 1,
           "keep_for_analysis": 1,
@@ -217,10 +219,10 @@
             "silicon-valley"
           ],
           "is_first_party": 0,
-          "signal_score": 0.68,
-          "usefulness_score": 0.72,
+          "signal_score": 0.71,
+          "usefulness_score": 0.75,
           "silicon_valley_score": 0.95,
-          "novelty_score": 0.58,
+          "novelty_score": 0.73,
           "evidence_type": "community_signal",
           "is_product_signal": 1,
           "keep_for_analysis": 1,
@@ -236,16 +238,17 @@
           "item_id": "hacker-news-ai-5",
           "company": "Hacker News AI",
           "product": "Hacker News AI",
-          "event_type": "feature_update",
-          "summary_cn": "Hacker News AI 围绕 Hacker News AI 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
+          "event_type": "agent_workflow_upgrade",
+          "summary_cn": "Hacker News AI 正在强化 Hacker News AI 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。",
           "keywords": [
+            "agent",
             "silicon-valley"
           ],
           "is_first_party": 0,
-          "signal_score": 0.68,
-          "usefulness_score": 0.72,
+          "signal_score": 0.77,
+          "usefulness_score": 0.81,
           "silicon_valley_score": 0.95,
-          "novelty_score": 0.61,
+          "novelty_score": 0.66,
           "evidence_type": "community_signal",
           "is_product_signal": 1,
           "keep_for_analysis": 1,
@@ -270,7 +273,7 @@
           "signal_score": 0.69,
           "usefulness_score": 0.73,
           "silicon_valley_score": 0.95,
-          "novelty_score": 0.62,
+          "novelty_score": 0.66,
           "evidence_type": "community_signal",
           "is_product_signal": 1,
           "keep_for_analysis": 1,
@@ -292,10 +295,10 @@
             "silicon-valley"
           ],
           "is_first_party": 0,
-          "signal_score": 0.67,
-          "usefulness_score": 0.71,
+          "signal_score": 0.69,
+          "usefulness_score": 0.73,
           "silicon_valley_score": 0.95,
-          "novelty_score": 0.56,
+          "novelty_score": 0.66,
           "evidence_type": "community_signal",
           "is_product_signal": 1,
           "keep_for_analysis": 1,
@@ -311,16 +314,17 @@
           "item_id": "hacker-news-ai-8",
           "company": "Hacker News AI",
           "product": "Hacker News AI",
-          "event_type": "feature_update",
-          "summary_cn": "Hacker News AI 围绕 Hacker News AI 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
+          "event_type": "agent_workflow_upgrade",
+          "summary_cn": "Hacker News AI 正在强化 Hacker News AI 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。",
           "keywords": [
+            "agent",
             "silicon-valley"
           ],
           "is_first_party": 0,
-          "signal_score": 0.69,
-          "usefulness_score": 0.73,
+          "signal_score": 0.78,
+          "usefulness_score": 0.82,
           "silicon_valley_score": 0.95,
-          "novelty_score": 0.67,
+          "novelty_score": 0.7,
           "evidence_type": "community_signal",
           "is_product_signal": 1,
           "keep_for_analysis": 1,
@@ -629,11 +633,11 @@
       ]
     },
     {
-      "merged_event_id": "evt-016",
+      "merged_event_id": "evt-017",
       "canonical_title": "腾讯混元产品页更新",
       "company": "Tencent",
       "product": "混元",
-      "event_date": "2026-12-30T16:30:15.047585+00:00",
+      "event_date": "2026-12-30T22:21:56.360663+00:00",
       "core_change": "Tencent 围绕 混元 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
       "sources_count": 1,
       "primary_source_url": "https://cloud.tencent.com/product/hunyuan",
@@ -651,7 +655,7 @@
       ],
       "supporting_sources": [
         {
-          "merged_event_id": "evt-016",
+          "merged_event_id": "evt-017",
           "raw_item_id": "腾讯混元-1",
           "source_role": "primary"
         }
@@ -683,11 +687,11 @@
       ]
     },
     {
-      "merged_event_id": "evt-015",
+      "merged_event_id": "evt-016",
       "canonical_title": "阿里云百炼产品页更新",
       "company": "Alibaba Cloud",
       "product": "百炼",
-      "event_date": "2026-12-30T16:30:12.818201+00:00",
+      "event_date": "2026-12-30T22:21:54.537259+00:00",
       "core_change": "Alibaba Cloud 围绕 百炼 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
       "sources_count": 1,
       "primary_source_url": "https://www.aliyun.com/product/bailian",
@@ -705,7 +709,7 @@
       ],
       "supporting_sources": [
         {
-          "merged_event_id": "evt-015",
+          "merged_event_id": "evt-016",
           "raw_item_id": "阿里云百炼-1",
           "source_role": "primary"
         }
@@ -737,11 +741,11 @@
       ]
     },
     {
-      "merged_event_id": "evt-014",
+      "merged_event_id": "evt-015",
       "canonical_title": "豆包大模型产品页更新",
       "company": "字节豆包",
       "product": "豆包大模型",
-      "event_date": "2026-12-30T16:30:08.054205+00:00",
+      "event_date": "2026-12-30T22:21:50.354190+00:00",
       "core_change": "字节豆包 围绕 豆包大模型 推出新的 API 或 SDK 能力，重点强化开发者集成和工作流接入。",
       "sources_count": 1,
       "primary_source_url": "https://www.volcengine.com/product/doubao",
@@ -760,7 +764,7 @@
       ],
       "supporting_sources": [
         {
-          "merged_event_id": "evt-014",
+          "merged_event_id": "evt-015",
           "raw_item_id": "豆包大模型-1",
           "source_role": "primary"
         }
@@ -794,11 +798,11 @@
       ]
     },
     {
-      "merged_event_id": "evt-013",
+      "merged_event_id": "evt-014",
       "canonical_title": "MiniMax Speech 2.8",
       "company": "MiniMax",
       "product": "MiniMax",
-      "event_date": "2026-12-30T16:30:06.607614+00:00",
+      "event_date": "2026-12-30T22:21:48.985173+00:00",
       "core_change": "MiniMax 围绕 MiniMax 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
       "sources_count": 1,
       "primary_source_url": "https://www.minimaxi.com/news/minimax-speech-28",
@@ -816,7 +820,7 @@
       ],
       "supporting_sources": [
         {
-          "merged_event_id": "evt-013",
+          "merged_event_id": "evt-014",
           "raw_item_id": "minimax-官方动态-1",
           "source_role": "primary"
         }
@@ -848,11 +852,11 @@
       ]
     },
     {
-      "merged_event_id": "evt-012",
+      "merged_event_id": "evt-013",
       "canonical_title": "Kimi K2 Thinking 模型发布并开源，全面提升 Agent 和推理能力",
       "company": "月之暗面",
       "product": "Kimi",
-      "event_date": "2026-12-30T16:30:01.966231+00:00",
+      "event_date": "2026-12-30T22:21:45.233393+00:00",
       "core_change": "月之暗面 正在强化 Kimi 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。",
       "sources_count": 8,
       "primary_source_url": "https://platform.moonshot.cn/blog/posts/k2-think",
@@ -871,42 +875,42 @@
       ],
       "supporting_sources": [
         {
-          "merged_event_id": "evt-012",
+          "merged_event_id": "evt-013",
           "raw_item_id": "kimi-开放平台博客-2",
           "source_role": "primary"
         },
         {
-          "merged_event_id": "evt-012",
+          "merged_event_id": "evt-013",
           "raw_item_id": "kimi-开放平台博客-1",
           "source_role": "event_update"
         },
         {
-          "merged_event_id": "evt-012",
+          "merged_event_id": "evt-013",
           "raw_item_id": "kimi-开放平台博客-3",
           "source_role": "event_update"
         },
         {
-          "merged_event_id": "evt-012",
+          "merged_event_id": "evt-013",
           "raw_item_id": "kimi-开放平台博客-4",
           "source_role": "event_update"
         },
         {
-          "merged_event_id": "evt-012",
+          "merged_event_id": "evt-013",
           "raw_item_id": "kimi-开放平台博客-5",
           "source_role": "event_update"
         },
         {
-          "merged_event_id": "evt-012",
+          "merged_event_id": "evt-013",
           "raw_item_id": "kimi-开放平台博客-6",
           "source_role": "event_update"
         },
         {
-          "merged_event_id": "evt-012",
+          "merged_event_id": "evt-013",
           "raw_item_id": "kimi-开放平台博客-7",
           "source_role": "event_update"
         },
         {
-          "merged_event_id": "evt-012",
+          "merged_event_id": "evt-013",
           "raw_item_id": "kimi-开放平台博客-8",
           "source_role": "event_update"
         }
@@ -1119,11 +1123,121 @@
       ]
     },
     {
+      "merged_event_id": "evt-012",
+      "canonical_title": "智谱首份业绩报告发布，探索AGI智能上界 2026/03/31",
+      "company": "智谱",
+      "product": "GLM",
+      "event_date": "2026-12-30T22:21:42.624871+00:00",
+      "core_change": "智谱 围绕 GLM 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
+      "sources_count": 3,
+      "primary_source_url": "https://www.zhipuai.cn/zh/news/152",
+      "confidence": 0.99,
+      "merge_type": "event_update",
+      "primary_source_tier": "T0",
+      "trend_tags": [
+        "multimodal"
+      ],
+      "strongest_signal": "智谱 围绕 GLM 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
+      "explain_merge": [
+        "同公司、同产品、同能力方向的内容会优先归并。",
+        "主源按官方博客 > docs/changelog > GitHub release > 官方账号 > 社区 > 媒体选择。",
+        "event_update 表示同一能力演进链路中的后续补充更新。"
+      ],
+      "supporting_sources": [
+        {
+          "merged_event_id": "evt-012",
+          "raw_item_id": "智谱新闻-1",
+          "source_role": "primary"
+        },
+        {
+          "merged_event_id": "evt-012",
+          "raw_item_id": "智谱新闻-2",
+          "source_role": "event_update"
+        },
+        {
+          "merged_event_id": "evt-012",
+          "raw_item_id": "智谱新闻-3",
+          "source_role": "event_update"
+        }
+      ],
+      "processed_items": [
+        {
+          "item_id": "智谱新闻-1",
+          "company": "智谱",
+          "product": "GLM",
+          "event_type": "feature_update",
+          "summary_cn": "智谱 围绕 GLM 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
+          "keywords": [],
+          "is_first_party": 1,
+          "signal_score": 0.92,
+          "usefulness_score": 0.96,
+          "silicon_valley_score": 0.35,
+          "novelty_score": 1.0,
+          "evidence_type": "official_release",
+          "is_product_signal": 1,
+          "keep_for_analysis": 1,
+          "dedupe_group_id": "智谱-glm",
+          "realtime_bucket": "3h",
+          "explain_score": [
+            "已确认为 AI 产品动态。",
+            "一手源与 source tier 已进入评分。",
+            "novelty_score 体现近 7 天同公司同产品信号的新颖度。"
+          ]
+        },
+        {
+          "item_id": "智谱新闻-2",
+          "company": "智谱",
+          "product": "GLM",
+          "event_type": "feature_update",
+          "summary_cn": "智谱 围绕 GLM 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
+          "keywords": [],
+          "is_first_party": 1,
+          "signal_score": 0.91,
+          "usefulness_score": 0.95,
+          "silicon_valley_score": 0.35,
+          "novelty_score": 0.96,
+          "evidence_type": "official_release",
+          "is_product_signal": 1,
+          "keep_for_analysis": 1,
+          "dedupe_group_id": "智谱-glm",
+          "realtime_bucket": "3h",
+          "explain_score": [
+            "已确认为 AI 产品动态。",
+            "一手源与 source tier 已进入评分。",
+            "novelty_score 体现近 7 天同公司同产品信号的新颖度。"
+          ]
+        },
+        {
+          "item_id": "智谱新闻-3",
+          "company": "智谱",
+          "product": "GLM",
+          "event_type": "feature_update",
+          "summary_cn": "智谱 围绕 GLM 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
+          "keywords": [],
+          "is_first_party": 1,
+          "signal_score": 0.9,
+          "usefulness_score": 0.94,
+          "silicon_valley_score": 0.35,
+          "novelty_score": 0.86,
+          "evidence_type": "official_release",
+          "is_product_signal": 1,
+          "keep_for_analysis": 1,
+          "dedupe_group_id": "智谱-glm",
+          "realtime_bucket": "3h",
+          "explain_score": [
+            "已确认为 AI 产品动态。",
+            "一手源与 source tier 已进入评分。",
+            "novelty_score 体现近 7 天同公司同产品信号的新颖度。"
+          ]
+        }
+      ]
+    },
+    {
       "merged_event_id": "evt-010",
       "canonical_title": "Mistral AI 新闻中心更新",
       "company": "Mistral AI",
       "product": "Le Chat",
-      "event_date": "2026-12-30T16:27:16.274093+00:00",
+      "event_date": "2026-12-30T22:21:37.726697+00:00",
       "core_change": "Mistral AI 围绕 Le Chat 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
       "sources_count": 1,
       "primary_source_url": "https://mistral.ai/news/",
@@ -1179,7 +1293,7 @@
       "canonical_title": "Publications",
       "company": "Runway",
       "product": "Runway",
-      "event_date": "2026-12-30T16:27:15.833432+00:00",
+      "event_date": "2026-12-30T22:21:37.480472+00:00",
       "core_change": "Runway 围绕 Runway 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
       "sources_count": 8,
       "primary_source_url": "https://runwayml.com/research/publications",
@@ -1446,7 +1560,7 @@
       "canonical_title": "Changelog",
       "company": "Replit",
       "product": "Agents",
-      "event_date": "2026-12-30T16:27:15.456500+00:00",
+      "event_date": "2026-12-30T22:21:37.294104+00:00",
       "core_change": "Replit 围绕 Agents 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
       "sources_count": 8,
       "primary_source_url": "https://docs.replit.com/updates/2026/12/18/changelog",
@@ -1709,20 +1823,21 @@
     },
     {
       "merged_event_id": "evt-007",
-      "canonical_title": "NEW 你也可以阅读这篇博客的中文版",
+      "canonical_title": "MS-SWIFT 5.0: A Training Framework for Speed and Agentic Customization tastelikefeet • 10 days ago • 30",
       "company": "Hugging Face",
       "product": "Open Models",
-      "event_date": "2026-12-30T16:27:15.217787+00:00",
-      "core_change": "Hugging Face 围绕 Open Models 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
+      "event_date": "2026-12-30T22:21:37.079803+00:00",
+      "core_change": "Hugging Face 正在强化 Open Models 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。",
       "sources_count": 8,
-      "primary_source_url": "https://huggingface.co/blog/zh",
+      "primary_source_url": "https://huggingface.co/blog/tastelikefeet/ms-swift-50-a-training-framework-for-speed-and-age",
       "confidence": 0.99,
       "merge_type": "event_update",
       "primary_source_tier": "T1",
       "trend_tags": [
-        "multimodal"
+        "agent",
+        "developer_tooling"
       ],
-      "strongest_signal": "Hugging Face 围绕 Open Models 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
+      "strongest_signal": "Hugging Face 正在强化 Open Models 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。",
       "explain_merge": [
         "同公司、同产品、同能力方向的内容会优先归并。",
         "主源按官方博客 > docs/changelog > GitHub release > 官方账号 > 社区 > 媒体选择。",
@@ -1731,42 +1846,42 @@
       "supporting_sources": [
         {
           "merged_event_id": "evt-007",
-          "raw_item_id": "hugging-face-blog-2",
-          "source_role": "supporting"
-        },
-        {
-          "merged_event_id": "evt-007",
-          "raw_item_id": "hugging-face-blog-4",
-          "source_role": "supporting"
-        },
-        {
-          "merged_event_id": "evt-007",
-          "raw_item_id": "hugging-face-blog-5",
-          "source_role": "supporting"
-        },
-        {
-          "merged_event_id": "evt-007",
-          "raw_item_id": "hugging-face-blog-6",
-          "source_role": "supporting"
-        },
-        {
-          "merged_event_id": "evt-007",
-          "raw_item_id": "hugging-face-blog-7",
-          "source_role": "supporting"
-        },
-        {
-          "merged_event_id": "evt-007",
           "raw_item_id": "hugging-face-blog-8",
-          "source_role": "supporting"
-        },
-        {
-          "merged_event_id": "evt-007",
-          "raw_item_id": "hugging-face-blog-1",
           "source_role": "primary"
         },
         {
           "merged_event_id": "evt-007",
+          "raw_item_id": "hugging-face-blog-1",
+          "source_role": "event_update"
+        },
+        {
+          "merged_event_id": "evt-007",
+          "raw_item_id": "hugging-face-blog-2",
+          "source_role": "event_update"
+        },
+        {
+          "merged_event_id": "evt-007",
           "raw_item_id": "hugging-face-blog-3",
+          "source_role": "event_update"
+        },
+        {
+          "merged_event_id": "evt-007",
+          "raw_item_id": "hugging-face-blog-4",
+          "source_role": "event_update"
+        },
+        {
+          "merged_event_id": "evt-007",
+          "raw_item_id": "hugging-face-blog-5",
+          "source_role": "event_update"
+        },
+        {
+          "merged_event_id": "evt-007",
+          "raw_item_id": "hugging-face-blog-6",
+          "source_role": "event_update"
+        },
+        {
+          "merged_event_id": "evt-007",
+          "raw_item_id": "hugging-face-blog-7",
           "source_role": "event_update"
         }
       ],
@@ -1951,16 +2066,17 @@
           "item_id": "hugging-face-blog-8",
           "company": "Hugging Face",
           "product": "Open Models",
-          "event_type": "feature_update",
-          "summary_cn": "Hugging Face 围绕 Open Models 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
+          "event_type": "agent_workflow_upgrade",
+          "summary_cn": "Hugging Face 正在强化 Open Models 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。",
           "keywords": [
+            "agent",
             "silicon-valley"
           ],
           "is_first_party": 1,
-          "signal_score": 0.92,
-          "usefulness_score": 0.96,
+          "signal_score": 1.0,
+          "usefulness_score": 1.0,
           "silicon_valley_score": 0.95,
-          "novelty_score": 0.6,
+          "novelty_score": 0.65,
           "evidence_type": "official_release",
           "is_product_signal": 1,
           "keep_for_analysis": 1,
@@ -1979,7 +2095,7 @@
       "canonical_title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
       "company": "NVIDIA",
       "product": "AI Stack",
-      "event_date": "2026-12-30T16:27:15.048476+00:00",
+      "event_date": "2026-12-30T22:21:36.979573+00:00",
       "core_change": "NVIDIA 正在强化 AI Stack 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。",
       "sources_count": 8,
       "primary_source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
@@ -2249,7 +2365,7 @@
       "canonical_title": "Dec 7, 2026",
       "company": "Cursor",
       "product": "Cursor",
-      "event_date": "2026-12-30T16:27:14.919646+00:00",
+      "event_date": "2026-12-30T22:21:36.920644+00:00",
       "core_change": "Cursor 围绕 Cursor 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
       "sources_count": 7,
       "primary_source_url": "https://www.cursor.com/changelog/multiplayer-slack",
@@ -2485,7 +2601,7 @@
       "canonical_title": "Announcements",
       "company": "Anthropic",
       "product": "Claude",
-      "event_date": "2026-12-30T16:27:14.120656+00:00",
+      "event_date": "2026-12-30T22:21:36.466222+00:00",
       "core_change": "Anthropic 围绕 Claude 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
       "sources_count": 8,
       "primary_source_url": "https://www.anthropic.com/news/announcements",
@@ -2751,7 +2867,7 @@
       "canonical_title": "Research",
       "company": "OpenAI",
       "product": "OpenAI API",
-      "event_date": "2026-12-30T16:27:13.946909+00:00",
+      "event_date": "2026-12-30T22:21:36.345346+00:00",
       "core_change": "OpenAI 围绕 OpenAI API 推出新能力，显示产品功能仍在持续迭代和场景扩展。",
       "sources_count": 8,
       "primary_source_url": "https://openai.com/research/index/",
@@ -3017,7 +3133,7 @@
   "observation_cards": [
     "今日最值得关注变化：多模态",
     "今日海外最强信号：Research",
-    "今日国内跟进点：Kimi K2 Thinking 模型发布并开源，全面提升 Agent 和推理能力"
+    "今日国内跟进点：智谱首份业绩报告发布，探索AGI智能上界 2026/03/31"
   ],
   "sources": [
     {
@@ -3027,14 +3143,14 @@
       "region": "global",
       "frequency_minutes": 30,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:27:14.120971+00:00",
+      "last_success_at": "2026-12-30T22:21:36.466574+00:00",
       "last_error": "",
       "health": {
         "source_name": "Anthropic News",
-        "last_success_at": "2026-12-30T16:27:14.120971+00:00",
+        "last_success_at": "2026-12-30T22:21:36.466574+00:00",
         "last_item_count": 8,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 173.95,
+        "avg_latency_ms": 121.09,
         "extractor_status": "healthy"
       }
     },
@@ -3045,14 +3161,14 @@
       "region": "global",
       "frequency_minutes": 30,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:27:14.919830+00:00",
+      "last_success_at": "2026-12-30T22:21:36.920863+00:00",
       "last_error": "",
       "health": {
         "source_name": "Cursor Changelog",
-        "last_success_at": "2026-12-30T16:27:14.919830+00:00",
+        "last_success_at": "2026-12-30T22:21:36.920863+00:00",
         "last_item_count": 7,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 418.09,
+        "avg_latency_ms": 270.75,
         "extractor_status": "healthy"
       }
     },
@@ -3063,14 +3179,14 @@
       "region": "cn",
       "frequency_minutes": 30,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:27:16.916813+00:00",
+      "last_success_at": "2026-12-30T22:21:40.993804+00:00",
       "last_error": "",
       "health": {
         "source_name": "DeepSeek Official",
-        "last_success_at": "2026-12-30T16:27:16.916813+00:00",
+        "last_success_at": "2026-12-30T22:21:40.993804+00:00",
         "last_item_count": 0,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 202.09,
+        "avg_latency_ms": 86.42,
         "extractor_status": "healthy_no_new_items"
       }
     },
@@ -3081,14 +3197,14 @@
       "region": "global",
       "frequency_minutes": 30,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:27:14.255330+00:00",
+      "last_success_at": "2026-12-30T22:21:36.539436+00:00",
       "last_error": "",
       "health": {
         "source_name": "Google DeepMind Blog",
-        "last_success_at": "2026-12-30T16:27:14.255330+00:00",
+        "last_success_at": "2026-12-30T22:21:36.539436+00:00",
         "last_item_count": 8,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 134.35,
+        "avg_latency_ms": 72.85,
         "extractor_status": "healthy"
       }
     },
@@ -3099,14 +3215,14 @@
       "region": "cn",
       "frequency_minutes": 120,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:30:01.966294+00:00",
+      "last_success_at": "2026-12-30T22:21:45.233510+00:00",
       "last_error": "",
       "health": {
         "source_name": "Kimi 开放平台博客",
-        "last_success_at": "2026-12-30T16:30:01.966294+00:00",
+        "last_success_at": "2026-12-30T22:21:45.233510+00:00",
         "last_item_count": 8,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 4407.33,
+        "avg_latency_ms": 2608.32,
         "extractor_status": "healthy"
       }
     },
@@ -3124,7 +3240,7 @@
         "last_success_at": "",
         "last_item_count": 0,
         "success_rate_7d": 0.0,
-        "avg_latency_ms": 199.57,
+        "avg_latency_ms": 84.37,
         "extractor_status": "error: 400 Client Error: Bad Request for url: https://ai.meta.com/blog/"
       }
     },
@@ -3135,14 +3251,14 @@
       "region": "cn",
       "frequency_minutes": 120,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:30:06.607687+00:00",
+      "last_success_at": "2026-12-30T22:21:48.985269+00:00",
       "last_error": "",
       "health": {
         "source_name": "MiniMax 官方动态",
-        "last_success_at": "2026-12-30T16:30:06.607687+00:00",
+        "last_success_at": "2026-12-30T22:21:48.985269+00:00",
         "last_item_count": 1,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 4641.39,
+        "avg_latency_ms": 3751.75,
         "extractor_status": "healthy"
       }
     },
@@ -3153,14 +3269,14 @@
       "region": "global",
       "frequency_minutes": 120,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:27:16.274381+00:00",
+      "last_success_at": "2026-12-30T22:21:37.727071+00:00",
       "last_error": "",
       "health": {
         "source_name": "Mistral AI News",
-        "last_success_at": "2026-12-30T16:27:16.274381+00:00",
+        "last_success_at": "2026-12-30T22:21:37.727071+00:00",
         "last_item_count": 1,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 440.61,
+        "avg_latency_ms": 246.2,
         "extractor_status": "healthy"
       }
     },
@@ -3171,14 +3287,14 @@
       "region": "global",
       "frequency_minutes": 120,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:27:15.048546+00:00",
+      "last_success_at": "2026-12-30T22:21:36.979656+00:00",
       "last_error": "",
       "health": {
         "source_name": "NVIDIA Generative AI Blog",
-        "last_success_at": "2026-12-30T16:27:15.048546+00:00",
+        "last_success_at": "2026-12-30T22:21:36.979656+00:00",
         "last_item_count": 8,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 128.71,
+        "avg_latency_ms": 58.79,
         "extractor_status": "healthy"
       }
     },
@@ -3189,14 +3305,14 @@
       "region": "global",
       "frequency_minutes": 30,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:27:13.947019+00:00",
+      "last_success_at": "2026-12-30T22:21:36.345477+00:00",
       "last_error": "",
       "health": {
         "source_name": "OpenAI News",
-        "last_success_at": "2026-12-30T16:27:13.947019+00:00",
+        "last_success_at": "2026-12-30T22:21:36.345477+00:00",
         "last_item_count": 8,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 380.73,
+        "avg_latency_ms": 317.3,
         "extractor_status": "healthy"
       }
     },
@@ -3214,7 +3330,7 @@
         "last_success_at": "",
         "last_item_count": 0,
         "success_rate_7d": 0.0,
-        "avg_latency_ms": 46.66,
+        "avg_latency_ms": 26.16,
         "extractor_status": "error: 403 Client Error: Forbidden for url: https://www.perplexity.ai/hub/blog"
       }
     },
@@ -3225,14 +3341,14 @@
       "region": "global",
       "frequency_minutes": 120,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:27:15.456582+00:00",
+      "last_success_at": "2026-12-30T22:21:37.294198+00:00",
       "last_error": "",
       "health": {
         "source_name": "Replit Updates",
-        "last_success_at": "2026-12-30T16:27:15.456582+00:00",
+        "last_success_at": "2026-12-30T22:21:37.294198+00:00",
         "last_item_count": 8,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 238.68,
+        "avg_latency_ms": 214.38,
         "extractor_status": "healthy"
       }
     },
@@ -3243,14 +3359,14 @@
       "region": "global",
       "frequency_minutes": 120,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:27:15.833774+00:00",
+      "last_success_at": "2026-12-30T22:21:37.480865+00:00",
       "last_error": "",
       "health": {
         "source_name": "Runway Research",
-        "last_success_at": "2026-12-30T16:27:15.833774+00:00",
+        "last_success_at": "2026-12-30T22:21:37.480865+00:00",
         "last_item_count": 8,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 377.19,
+        "avg_latency_ms": 186.67,
         "extractor_status": "healthy"
       }
     },
@@ -3261,15 +3377,15 @@
       "region": "cn",
       "frequency_minutes": 120,
       "enabled": 1,
-      "last_success_at": "",
-      "last_error": "HTTPSConnectionPool(host='www.zhipuai.cn', port=443): Max retries exceeded with url: /zh/news (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.zhipuai.cn', port=443) at 0x7f6b26ee7410>, 'Connection to www.zhipuai.cn timed out. (connect timeout=20)'))",
+      "last_success_at": "2026-12-30T22:21:42.625181+00:00",
+      "last_error": "",
       "health": {
         "source_name": "智谱新闻",
-        "last_success_at": "",
-        "last_item_count": 0,
-        "success_rate_7d": 0.0,
-        "avg_latency_ms": 160642.13,
-        "extractor_status": "error: HTTPSConnectionPool(host='www.zhipuai.cn', port=443): Max retries exceeded with url: /zh/news (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.zhipuai.cn', port=443) at 0x7f6b26ee7410>, 'Connection to www.zhipuai.cn timed out. (connect timeout=20)'))"
+        "last_success_at": "2026-12-30T22:21:42.625181+00:00",
+        "last_item_count": 3,
+        "success_rate_7d": 1.0,
+        "avg_latency_ms": 1631.37,
+        "extractor_status": "healthy"
       }
     },
     {
@@ -3286,7 +3402,7 @@
         "last_success_at": "",
         "last_item_count": 0,
         "success_rate_7d": 0.0,
-        "avg_latency_ms": 4154.79,
+        "avg_latency_ms": 3308.5,
         "extractor_status": "error: 503 Server Error: Service Unavailable for url: https://cloud.baidu.com/article/3673834"
       }
     },
@@ -3297,14 +3413,14 @@
       "region": "cn",
       "frequency_minutes": 120,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:30:15.047617+00:00",
+      "last_success_at": "2026-12-30T22:21:56.360694+00:00",
       "last_error": "",
       "health": {
         "source_name": "腾讯混元",
-        "last_success_at": "2026-12-30T16:30:15.047617+00:00",
+        "last_success_at": "2026-12-30T22:21:56.360694+00:00",
         "last_item_count": 1,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 2229.38,
+        "avg_latency_ms": 1823.41,
         "extractor_status": "healthy"
       }
     },
@@ -3315,14 +3431,14 @@
       "region": "cn",
       "frequency_minutes": 120,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:30:08.054241+00:00",
+      "last_success_at": "2026-12-30T22:21:50.354222+00:00",
       "last_error": "",
       "health": {
         "source_name": "豆包大模型",
-        "last_success_at": "2026-12-30T16:30:08.054241+00:00",
+        "last_success_at": "2026-12-30T22:21:50.354222+00:00",
         "last_item_count": 1,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 1446.55,
+        "avg_latency_ms": 1368.98,
         "extractor_status": "healthy"
       }
     },
@@ -3333,14 +3449,14 @@
       "region": "cn",
       "frequency_minutes": 120,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:30:12.818230+00:00",
+      "last_success_at": "2026-12-30T22:21:54.537285+00:00",
       "last_error": "",
       "health": {
         "source_name": "阿里云百炼",
-        "last_success_at": "2026-12-30T16:30:12.818230+00:00",
+        "last_success_at": "2026-12-30T22:21:54.537285+00:00",
         "last_item_count": 1,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 609.01,
+        "avg_latency_ms": 874.35,
         "extractor_status": "healthy"
       }
     },
@@ -3351,14 +3467,14 @@
       "region": "global",
       "frequency_minutes": 120,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:27:15.217894+00:00",
+      "last_success_at": "2026-12-30T22:21:37.079814+00:00",
       "last_error": "",
       "health": {
         "source_name": "Hugging Face Blog",
-        "last_success_at": "2026-12-30T16:27:15.217894+00:00",
+        "last_success_at": "2026-12-30T22:21:37.079814+00:00",
         "last_item_count": 8,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 169.34,
+        "avg_latency_ms": 100.16,
         "extractor_status": "healthy"
       }
     },
@@ -3369,14 +3485,14 @@
       "region": "global",
       "frequency_minutes": 120,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:27:16.574532+00:00",
+      "last_success_at": "2026-12-30T22:21:40.844808+00:00",
       "last_error": "",
       "health": {
         "source_name": "Hacker News AI",
-        "last_success_at": "2026-12-30T16:27:16.574532+00:00",
+        "last_success_at": "2026-12-30T22:21:40.844808+00:00",
         "last_item_count": 8,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 300.13,
+        "avg_latency_ms": 3117.73,
         "extractor_status": "healthy"
       }
     },
@@ -3387,21 +3503,21 @@
       "region": "global",
       "frequency_minutes": 120,
       "enabled": 1,
-      "last_success_at": "2026-12-30T16:27:16.714718+00:00",
+      "last_success_at": "2026-12-30T22:21:40.907385+00:00",
       "last_error": "",
       "health": {
         "source_name": "Product Hunt AI",
-        "last_success_at": "2026-12-30T16:27:16.714718+00:00",
+        "last_success_at": "2026-12-30T22:21:40.907385+00:00",
         "last_item_count": 0,
         "success_rate_7d": 1.0,
-        "avg_latency_ms": 140.19,
+        "avg_latency_ms": 62.58,
         "extractor_status": "healthy_no_new_items"
       }
     }
   ],
   "reports": {
-    "daily_markdown": "# AI Pulse Tracker 实时日报\n\n## 今日概览\n- 最近成功更新时间：2026/12/31 00:30\n- 今日核心判断：核心变化：AI 产品竞争正从单点模型能力转向 Agent 执行、开发入口与多模态场景落地。\n- 24 小时新事件：16\n- 高优先级事件：75\n\n## 今日最值得看的实时信号\n- Paris blames AI for surge in cyberattacks after parliament hit｜来源等级 T2｜Hacker News AI 围绕 Hacker News AI 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://www.rapporteur.com/news/paris-blames-ai-for-surge-in-cyberattacks-after-parliament-hit/\n- Bringing real-time security oversight to AI agents｜来源等级 T0｜Google DeepMind Blog 正在强化 Google DeepMind Blog 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。｜主源: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/\n- Dedicated cryptanalysis safeguards for Gemini｜来源等级 T0｜Google DeepMind 围绕 Gemini 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\n- 腾讯混元产品页更新｜来源等级 T0｜Tencent 围绕 混元 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://cloud.tencent.com/product/hunyuan\n- 阿里云百炼产品页更新｜来源等级 T0｜Alibaba Cloud 围绕 百炼 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://www.aliyun.com/product/bailian\n- 豆包大模型产品页更新｜来源等级 T0｜字节豆包 围绕 豆包大模型 推出新的 API 或 SDK 能力，重点强化开发者集成和工作流接入。｜主源: https://www.volcengine.com/product/doubao\n\n## 观察结论卡\n- 今日最值得关注变化：多模态\n- 今日海外最强信号：Research\n- 今日国内跟进点：Kimi K2 Thinking 模型发布并开源，全面提升 Agent 和推理能力",
-    "weekly_markdown": "# AI Pulse Tracker 趋势周报\n\n## 本周判断\n- 最强趋势：多模态\n- 证据偏弱趋势：企业化落地\n- 热门公司：OpenAI / Anthropic / Google DeepMind / Google DeepMind Blog / Cursor\n- 热门产品：OpenAI API / Claude / Gemini / Google DeepMind Blog / Cursor\n\n## 趋势解读\n- 核心变化：AI 产品竞争正从单点模型能力转向 Agent 执行、开发入口与多模态场景落地。\n\n## 本周高价值事件\n- Paris blames AI for surge in cyberattacks after parliament hit｜来源等级 T2｜Hacker News AI 围绕 Hacker News AI 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://www.rapporteur.com/news/paris-blames-ai-for-surge-in-cyberattacks-after-parliament-hit/\n- Bringing real-time security oversight to AI agents｜来源等级 T0｜Google DeepMind Blog 正在强化 Google DeepMind Blog 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。｜主源: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/\n- Dedicated cryptanalysis safeguards for Gemini｜来源等级 T0｜Google DeepMind 围绕 Gemini 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\n- 腾讯混元产品页更新｜来源等级 T0｜Tencent 围绕 混元 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://cloud.tencent.com/product/hunyuan\n- 阿里云百炼产品页更新｜来源等级 T0｜Alibaba Cloud 围绕 百炼 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://www.aliyun.com/product/bailian",
+    "daily_markdown": "# AI Pulse Tracker 实时日报\n\n## 今日概览\n- 最近成功更新时间：2026/12/31 06:21\n- 今日核心判断：核心变化：AI 产品竞争正从单点模型能力转向 Agent 执行、开发入口与多模态场景落地。\n- 24 小时新事件：17\n- 高优先级事件：78\n\n## 今日最值得看的实时信号\n- Can AI agent security be a convenient choice rather than just a burden?｜来源等级 T2｜Hacker News AI 正在强化 Hacker News AI 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。｜主源: https://medium.com/humanai/ai-agents-sandbox-as-code-1c202ca5fd1c?sk=69772c74d5be9fb1c19301c617f7ecf9\n- Bringing real-time security oversight to AI agents｜来源等级 T0｜Google DeepMind Blog 正在强化 Google DeepMind Blog 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。｜主源: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/\n- Dedicated cryptanalysis safeguards for Gemini｜来源等级 T0｜Google DeepMind 围绕 Gemini 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\n- 腾讯混元产品页更新｜来源等级 T0｜Tencent 围绕 混元 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://cloud.tencent.com/product/hunyuan\n- 阿里云百炼产品页更新｜来源等级 T0｜Alibaba Cloud 围绕 百炼 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://www.aliyun.com/product/bailian\n- 豆包大模型产品页更新｜来源等级 T0｜字节豆包 围绕 豆包大模型 推出新的 API 或 SDK 能力，重点强化开发者集成和工作流接入。｜主源: https://www.volcengine.com/product/doubao\n\n## 观察结论卡\n- 今日最值得关注变化：多模态\n- 今日海外最强信号：Research\n- 今日国内跟进点：智谱首份业绩报告发布，探索AGI智能上界 2026/03/31",
+    "weekly_markdown": "# AI Pulse Tracker 趋势周报\n\n## 本周判断\n- 最强趋势：多模态\n- 证据偏弱趋势：企业化落地\n- 热门公司：OpenAI / Anthropic / Google DeepMind / Google DeepMind Blog / Cursor\n- 热门产品：OpenAI API / Claude / Gemini / Google DeepMind Blog / Cursor\n\n## 趋势解读\n- 核心变化：AI 产品竞争正从单点模型能力转向 Agent 执行、开发入口与多模态场景落地。\n\n## 本周高价值事件\n- Can AI agent security be a convenient choice rather than just a burden?｜来源等级 T2｜Hacker News AI 正在强化 Hacker News AI 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。｜主源: https://medium.com/humanai/ai-agents-sandbox-as-code-1c202ca5fd1c?sk=69772c74d5be9fb1c19301c617f7ecf9\n- Bringing real-time security oversight to AI agents｜来源等级 T0｜Google DeepMind Blog 正在强化 Google DeepMind Blog 的 Agent 工作流能力，说明产品形态继续向可执行任务链路演进。｜主源: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/\n- Dedicated cryptanalysis safeguards for Gemini｜来源等级 T0｜Google DeepMind 围绕 Gemini 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\n- 腾讯混元产品页更新｜来源等级 T0｜Tencent 围绕 混元 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://cloud.tencent.com/product/hunyuan\n- 阿里云百炼产品页更新｜来源等级 T0｜Alibaba Cloud 围绕 百炼 推出新能力，显示产品功能仍在持续迭代和场景扩展。｜主源: https://www.aliyun.com/product/bailian",
     "executive_summary": {
       "one_liner": "核心变化：AI 产品竞争正从单点模型能力转向 Agent 执行、开发入口与多模态场景落地。",
       "strongest_trend": "多模态",
@@ -3410,59 +3526,59 @@
     "observation_cards": [
       "今日最值得关注变化：多模态",
       "今日海外最强信号：Research",
-      "今日国内跟进点：Kimi K2 Thinking 模型发布并开源，全面提升 Agent 和推理能力"
+      "今日国内跟进点：智谱首份业绩报告发布，探索AGI智能上界 2026/03/31"
     ]
   },
   "job_status": [
     {
       "id": 5,
-      "run_id": "8c4066c2-243e-455a-9de1-c773f35f5ac0",
+      "run_id": "ba9a612b-25be-4960-a182-b0d51408f9e0",
       "job_name": "github-actions",
       "stage": "analyze",
-      "started_at": "2026-12-30T16:27:13.564696+00:00",
-      "finished_at": "2026-12-30T16:30:15.095854+00:00",
+      "started_at": "2026-12-30T22:21:36.026315+00:00",
+      "finished_at": "2026-12-30T22:21:56.424715+00:00",
       "status": "success",
       "message": "report-7d-2026-12-30"
     },
     {
       "id": 4,
-      "run_id": "8c4066c2-243e-455a-9de1-c773f35f5ac0",
+      "run_id": "ba9a612b-25be-4960-a182-b0d51408f9e0",
       "job_name": "github-actions",
       "stage": "merge",
-      "started_at": "2026-12-30T16:27:13.564696+00:00",
-      "finished_at": "2026-12-30T16:30:15.094017+00:00",
+      "started_at": "2026-12-30T22:21:36.026315+00:00",
+      "finished_at": "2026-12-30T22:21:56.422205+00:00",
       "status": "success",
-      "message": "events=16"
+      "message": "events=17"
     },
     {
       "id": 3,
-      "run_id": "8c4066c2-243e-455a-9de1-c773f35f5ac0",
+      "run_id": "ba9a612b-25be-4960-a182-b0d51408f9e0",
       "job_name": "github-actions",
       "stage": "filter",
-      "started_at": "2026-12-30T16:27:13.564696+00:00",
-      "finished_at": "2026-12-30T16:30:15.086941+00:00",
+      "started_at": "2026-12-30T22:21:36.026315+00:00",
+      "finished_at": "2026-12-30T22:21:56.411668+00:00",
       "status": "success",
-      "message": "retained=84"
+      "message": "retained=87"
     },
     {
       "id": 2,
-      "run_id": "8c4066c2-243e-455a-9de1-c773f35f5ac0",
+      "run_id": "ba9a612b-25be-4960-a182-b0d51408f9e0",
       "job_name": "github-actions",
       "stage": "enrich",
-      "started_at": "2026-12-30T16:27:13.564696+00:00",
-      "finished_at": "2026-12-30T16:30:15.084088+00:00",
+      "started_at": "2026-12-30T22:21:36.026315+00:00",
+      "finished_at": "2026-12-30T22:21:56.407415+00:00",
       "status": "success",
-      "message": "items=84"
+      "message": "items=87"
     },
     {
       "id": 1,
-      "run_id": "8c4066c2-243e-455a-9de1-c773f35f5ac0",
+      "run_id": "ba9a612b-25be-4960-a182-b0d51408f9e0",
       "job_name": "github-actions",
       "stage": "collect",
-      "started_at": "2026-12-30T16:27:13.564696+00:00",
-      "finished_at": "2026-12-30T16:30:15.051593+00:00",
+      "started_at": "2026-12-30T22:21:36.026315+00:00",
+      "finished_at": "2026-12-30T22:21:56.365328+00:00",
       "status": "success",
-      "message": "items=84"
+      "message": "items=87"
     }
   ]
 }
